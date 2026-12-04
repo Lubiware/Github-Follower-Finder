@@ -71,6 +71,7 @@
 		BF62A6AB23DA3A6700EB3700 /* GFButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GFButton.swift; sourceTree = "<group>"; };
 		BF62A6AD23DA3E6100EB3700 /* GFTextField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GFTextField.swift; sourceTree = "<group>"; };
 		BF7D1DA92416878E00417B51 /* UIHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UIHelper.swift; sourceTree = "<group>"; };
+		BF8302E230C3192C001AD85A /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 		BF84668F241A99BD0089D110 /* GFItemInfoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GFItemInfoView.swift; sourceTree = "<group>"; };
 		BF8A9A5A24216159004DFFD7 /* PersistenceManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceManager.swift; sourceTree = "<group>"; };
 		BF9EB1E5241C093800D66D23 /* GFInfoItemVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GFInfoItemVC.swift; sourceTree = "<group>"; };
@@ -178,6 +179,7 @@
 		BF62A68723D89F6500EB3700 = {
 			isa = PBXGroup;
 			children = (
+				BF8302E230C3192C001AD85A /* README.md */,
 				BF62A69223D89F6600EB3700 /* GHFollowers */,
 				BF62A69123D89F6500EB3700 /* Products */,
 			);
