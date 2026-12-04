@@ -139,4 +139,3 @@ GHFollowers.xcodeproj/       # Xcode project
 - The app uses GitHub's public, unauthenticated API endpoints. **Rate limits apply** and can affect requests.
 - Follower search filters **already-loaded results**, not every follower on GitHub.
 - Favorites are stored **locally on the device**, not synchronized to a GitHub account.
-- This repository is a historical portfolio project; no automated test target was found in the current repository.
